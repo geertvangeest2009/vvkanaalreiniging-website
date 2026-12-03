@@ -1,0 +1,80 @@
+/* One restrained motion rhythm, shared by the public pages. */
+:root { --motion-ease: cubic-bezier(.22, 1, .36, 1); }
+@keyframes entrance-rise {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes entrance-photo {
+  from { opacity: 0; transform: translateY(14px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes photo-settle {
+  from { transform: scale(1.035); }
+  to { transform: scale(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy, .hero-visual { animation: none; }
+  .hero-copy > *, .page-hero-copy > *, .page-hero-aside {
+    animation: entrance-rise 650ms var(--motion-ease) both;
+  }
+  .hero-copy > :nth-child(2), .page-hero-copy > :nth-child(2) { animation-delay: 65ms; }
+  .hero-copy > :nth-child(3), .page-hero-aside { animation-delay: 130ms; }
+  .hero-copy > :nth-child(4) { animation-delay: 195ms; }
+  .hero-copy > :nth-child(5) { animation-delay: 260ms; }
+  .hero-visual { animation: entrance-photo 850ms var(--motion-ease) 110ms both; }
+  .hero-photo { animation: photo-settle 1300ms var(--motion-ease) both; }
+  .hero-visual figcaption { animation: entrance-rise 700ms var(--motion-ease) 240ms both; }
+  [data-motion="pending"] { opacity: 0; translate: 0 22px; }
+  [data-motion="visible"] {
+    opacity: 1; translate: 0 0;
+    transition: opacity 650ms var(--motion-ease) var(--reveal-delay, 0ms),
+      translate 650ms var(--motion-ease) var(--reveal-delay, 0ms),
+      transform 300ms var(--motion-ease), box-shadow 300ms var(--motion-ease),
+      border-color 300ms ease;
+  }
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation-duration: 150ms; animation-timing-function: ease-out; }
+  ::view-transition-new(root) { animation-duration: 200ms; animation-timing-function: ease-out; }
+}
+.site-header { transition: background 300ms ease, box-shadow 300ms ease, border-color 300ms ease; }
+.site-header[data-scrolled="true"] { background: #fffffffa; box-shadow: 0 5px 24px #0b1c300c; border-bottom-color: #d8e6f1; }
+.button, .header-cta, .menu-toggle {
+  transition: background 240ms ease, color 240ms ease, transform 300ms var(--motion-ease), box-shadow 300ms ease;
+}
+.button:active, .header-cta:active, .menu-toggle:active { transform: translateY(1px); }
+.text-link, .contact-popover > a { transition: color 240ms ease, background 240ms ease; }
+.service-card, .detail-service { transition: transform 350ms var(--motion-ease), box-shadow 350ms ease, border-color 350ms ease; }
+.home-work-grid img, .work-gallery-image img { transition: transform 800ms var(--motion-ease); }
+.booking-choice span, .signal-option { transition: background 240ms ease, border-color 240ms ease, box-shadow 240ms ease; }
+:where(.booking-form, .review-form, .check-panel) :is(input, select, textarea) {
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.contact-popover {
+  animation: none; opacity: 0; visibility: hidden; pointer-events: none;
+  transform: translateY(-8px); transform-origin: top right;
+  transition: opacity 220ms ease, transform 300ms var(--motion-ease), visibility 0s linear 300ms;
+}
+.contact-popover.is-open {
+  opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0);
+  transition-delay: 0s;
+}
+.menu-toggle i { transition: transform 300ms var(--motion-ease); }
+@media (max-width: 900px) {
+  .site-header > nav, .menu-open > nav {
+    display: flex; flex-direction: column; align-items: stretch; gap: 0;
+    position: absolute; left: 0; top: 100%; right: 0; margin: 0;
+    padding: 12px var(--gutter) 24px; max-height: calc(100dvh - 78px);
+    overflow-y: auto; background: white; border-bottom: 1px solid var(--line);
+    box-shadow: 0 22px 40px #0b1c3014;
+    opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-10px);
+    transition: opacity 220ms ease, transform 300ms var(--motion-ease), visibility 0s linear 300ms;
+  }
+  .menu-open > nav { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); transition-delay: 0s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-motion] { opacity: 1; translate: none; }
+  .button:hover, .button:active, .header-cta:active, .menu-toggle:active,
+  .service-card:hover, .detail-service:hover { transform: none; }
+  .home-work-grid a:hover img, .work-gallery-grid figure:hover img { transform: none; }
+  @view-transition { navigation: none; }
+}
