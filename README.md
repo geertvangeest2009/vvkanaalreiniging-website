@@ -30,5 +30,9 @@ npm ci
 npm run build
 ```
 
-De kant-en-klare website staat dan in de map `out/`. Die map upload je naar de hosting.
+De kant-en-klare website staat dan in de map `out/`.
+
+## Online zetten (GitHub Pages)
+
+De live site draait op GitHub Pages, vanaf de branch `gh-pages` van deze repository. Zet na `npm run build` de inhoud van `out/` op die branch (zonder `_redirects`, dat is alleen voor Netlify). Het bestand `CNAME` zorgt voor het eigen domein vvkanaalreiniging.nl. Het bestand `.nojekyll` is nodig, want anders laat GitHub de map `_next` weg.
 Tijdens het bewerken kun je `npm run dev` gebruiken en `http://localhost:3000` openen.
