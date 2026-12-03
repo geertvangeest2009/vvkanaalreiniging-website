@@ -32,7 +32,7 @@ export default function Home() {
         </div>
 
         <figure className="hero-visual">
-          <img className="hero-photo" src="/kanaal-na.jpeg" alt="Een gereinigd ventilatiekanaal, gefotografeerd tijdens het werk van VVkanaalreiniging" width="1560" height="1170" fetchPriority="high" />
+          <img className="hero-photo" src="/kanaal-na.webp" alt="Een gereinigd ventilatiekanaal, gefotografeerd tijdens het werk van VVkanaalreiniging" width="1560" height="1170" fetchPriority="high" />
           <figcaption><span>VVkanaalreiniging</span><b>Grondig werk.<br />Zichtbaar resultaat.</b><small>Eigen werk · na reiniging</small></figcaption>
         </figure>
       </section>

@@ -20,7 +20,7 @@ export default function WorkResults() {
       <p className="work-result-description" aria-live="polite">{result.description}</p>
       <div className="project-pair">
         {[{ label: "Vóór reiniging", image: result.before }, { label: "Na reiniging", image: result.after }].map(item => <figure key={item.image}>
-          <a href={`/${item.image}`} target="_blank" rel="noreferrer" aria-label={`Open foto: ${result.label.toLowerCase()} ${item.label.toLowerCase()}`}><img src={`/${item.image}`} alt={`${result.label} ${item.label.toLowerCase()}, eigen werk van VVkanaalreiniging`} loading="lazy" decoding="async" width="1560" height="1170" /></a>
+          <a href={`/${item.image}`} target="_blank" rel="noreferrer" aria-label={`Open foto: ${result.label.toLowerCase()} ${item.label.toLowerCase()}`}><img src={`/${item.image.replace(".jpeg", ".webp")}`} alt={`${result.label} ${item.label.toLowerCase()}, eigen werk van VVkanaalreiniging`} loading="lazy" decoding="async" width="1560" height="1170" /></a>
           <figcaption><b>{item.label}</b><span>{result.label}</span></figcaption>
         </figure>)}
       </div>

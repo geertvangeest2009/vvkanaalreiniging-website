@@ -9,7 +9,7 @@ export default function BrandLogo({ className = "", href = "/" }: BrandLogoProps
       <span className="brand-image">
         {/* The supplied logo has generous white space above and below the artwork. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/vv-kanaalreiniging-logo.jpeg" alt="VVkanaalreiniging" width="2048" height="683" />
+        <img src="/vv-kanaalreiniging-logo.webp" alt="VVkanaalreiniging" width="2048" height="683" />
       </span>
     </a>
   );
