@@ -12,6 +12,7 @@ export default function SiteFooter() {
       <div><b>Pagina&apos;s</b><Link href="/">Home</Link><a href="/diensten">Onze pakketten</a><a href="/werkwijze">Werkwijze</a></div>
       <div><b>VVkanaalreiniging</b><a href="/over-ons">Over ons</a><a href="/reviews">Reviews</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/voorwaarden">Voorwaarden</a></div>
       <div><b>Direct contact</b><a href={telHref}>{business.phoneDisplay}</a><a href={mailHref}>{business.email}</a><p>KvK: {business.chamberOfCommerce}</p><p>{business.hours}</p></div>
+      <p className="footer-places">Werkgebied: {business.places.join(", ")} en omstreken.</p>
       <p className="footer-bottom">© {new Date().getFullYear()} {business.name} <span>{business.founders} · Werkgebied: {business.area} · {business.hours}</span></p>
     </footer>
     </>

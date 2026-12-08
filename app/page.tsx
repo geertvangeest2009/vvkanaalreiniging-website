@@ -7,7 +7,6 @@ import CleaningPackage from "./components/cleaning-package";
 import ContactActions from "./components/contact-actions";
 import { Arrow, Check } from "./components/icons";
 import WorkResults from "./components/work-results";
-import { business } from "./lib/business";
 
 export const metadata: Metadata = { alternates: { canonical: "https://vvkanaalreiniging.nl/" } };
 
@@ -83,7 +82,6 @@ export default function Home() {
       <section className="region-strip">
         <p><span /> Actief in het Westland en omstreken</p>
         <h2>Geef frisse lucht de ruimte.</h2>
-        <p className="region-places">We komen onder meer in {business.places.map(place => place.replace("-", "\u2011").replace(" ", "\u00a0")).join(", ")}.</p>
         <a className="button button-primary" href="/contact#contactopties">Neem contact op</a>
       </section>
 
