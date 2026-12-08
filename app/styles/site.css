@@ -747,6 +747,7 @@ footer > div > p { color: var(--on-dark-soft); font-size: .875rem; line-height: 
 .package-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; margin: 0 0 24px; }
 .package-price strong { font-family: var(--font-manrope), sans-serif; font-size: clamp(2.5rem, 5vw, 3.5rem); line-height: 1.1; letter-spacing: -.04em; color: var(--ink); }
 .package-price span { color: var(--muted); font-size: .95rem; }
+.cleaning-package-copy > p.package-price-text { color: var(--ink); font-weight: 600; font-size: 1.1rem; margin: 0 0 24px; }
 
 .google-review-invite { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 72px; align-items: center; background: var(--cream); scroll-margin-top: 115px; }
 .google-review-invite h2 { font-size: clamp(2rem,3.6vw,3.3rem); }

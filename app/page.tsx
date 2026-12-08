@@ -20,8 +20,8 @@ export default function Home() {
           <p className="eyebrow"><span /> Ventilatiekanalen reinigen in Westland en omstreken</p>
           <h1>Frisse lucht.<br /><em>Goed geregeld.</em></h1>
           <p className="hero-lead">
-            Een schone ventilatiebox, schone kanalen en schone ventielen.
-            VVkanaalreiniging verzorgt uitgebreide reiniging in het Westland en omstreken,
+            Een schone ventilatiebox, schone kanalen en schone ventielen. En ook je WTW-unit,
+            met nieuwe filters. VVkanaalreiniging verzorgt de reiniging in het Westland en omstreken,
             van eerste afspraak tot nette oplevering.
           </p>
           <ContactActions />
@@ -70,7 +70,7 @@ export default function Home() {
         <div className="home-founders-copy">
           <p className="eyebrow light"><span /> VVkanaalreiniging</p>
           <h2>Twee namen.<br /><em>Persoonlijk betrokken.</em></h2>
-          <p>Bij ons kun je terecht voor inspectie, reiniging en ventilatieadvies.</p>
+          <p>Bij ons kun je terecht voor inspectie, reiniging van je ventilatie en WTW-unit, en ventilatieadvies.</p>
           <a className="button button-light" href="/over-ons">Maak kennis met ons <Arrow /></a>
         </div>
         <div className="home-founders-brand">

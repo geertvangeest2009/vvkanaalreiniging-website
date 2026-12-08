@@ -10,7 +10,9 @@ export default function CleaningPackages() {
             <p className="eyebrow"><span /> {pkg.label}</p>
             <h2>{pkg.name}</h2>
             <p>{pkg.intro}</p>
-            <div className="package-price"><strong>{pkg.price}</strong><span>{pkg.priceNote}</span></div>
+            {pkg.price
+              ? <div className="package-price"><strong>{pkg.price}</strong><span>{pkg.priceNote}</span></div>
+              : <p className="package-price-text">{pkg.priceNote}</p>}
             <a className="button button-primary" href="/contact#contactopties">Maak een afspraak</a>
             <p className="package-appointment">We werken op afspraak.</p>
           </div>
