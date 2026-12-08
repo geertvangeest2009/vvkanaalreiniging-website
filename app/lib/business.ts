@@ -6,6 +6,7 @@ export const business = {
   phoneInternational: "+31624571437" as string,
   email: "info@vvkanaalreiniging.nl",
   area: "Westland en omstreken",
+  places: ["Naaldwijk", "'s-Gravenzande", "Monster", "Wateringen", "De Lier", "Honselersdijk", "Poeldijk", "Maasdijk", "Kwintsheul", "Ter Heijde"],
   address: "Nog in te vullen",
   chamberOfCommerce: "42012930",
   vatId: "Nog in te vullen",
