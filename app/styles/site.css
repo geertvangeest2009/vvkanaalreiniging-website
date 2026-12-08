@@ -692,6 +692,7 @@ footer .footer-business-data { grid-column: 1 / -1; display: flex; flex-directio
 }
 
 /* One package, with direct contact instead of an intake form. */
+.cleaning-packages { display: flex; flex-direction: column; gap: 32px; }
 .cleaning-package { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 64px; padding: 48px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--cream); }
 .cleaning-package h2 { font-size: clamp(1.8rem,3vw,2.8rem); margin-bottom: 20px; }
 .cleaning-package-copy > p:not(.eyebrow) { color: var(--muted); margin-bottom: 28px; }

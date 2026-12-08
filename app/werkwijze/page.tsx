@@ -6,7 +6,7 @@ import { Arrow, Check } from "../components/icons";
 export const metadata: Metadata = {
   alternates: { canonical: "/werkwijze" },
   title: "Werkwijze",
-  description: "Bekijk hoe VVkanaalreiniging in het Westland en omstreken één compleet reinigingspakket uitvoert en netjes oplevert.",
+  description: "Bekijk hoe VVkanaalreiniging in het Westland en omstreken de reiniging van je ventilatie of WTW-unit uitvoert en netjes oplevert.",
 };
 
 export default function WerkwijzePage() {
@@ -15,7 +15,7 @@ export default function WerkwijzePage() {
       <SiteHeader />
       <section className="process section process-page">
         <div className="process-content">
-          <div className="process-heading"><div><p className="eyebrow"><span /> Van bericht tot oplevering</p><h1 style={{ fontSize: "clamp(2.35rem, 4vw, 3.8rem)" }}>Eén pakket,<br /><em>van begin tot eind.</em></h1></div><p>We bieden één pakket aan: inspectie van de ventilatiebox, reinigen van de box, kanalen en ventielen, en ventilatieadvies.</p></div>
+          <div className="process-heading"><div><p className="eyebrow"><span /> Van bericht tot oplevering</p><h1 style={{ fontSize: "clamp(2.35rem, 4vw, 3.8rem)" }}>Heldere pakketten,<br /><em>van begin tot eind.</em></h1></div><p>We bieden twee pakketten aan: de uitgebreide reiniging van ventilatiebox, kanalen en ventielen, en het reinigen van je WTW-unit inclusief het verwisselen van de filters.</p></div>
           <div className="process-steps large">
             <article><span>1</span><div><h3>Contact & afspraak</h3><p>Neem contact op via WhatsApp, telefoon of e-mail. We bespreken het pakket en spreken de prijs en datum duidelijk af.</p></div></article>
             <article><span>2</span><div><h3>Inspectie & reiniging</h3><p>We inspecteren de ventilatiebox en reinigen de box, ventilatiekanalen en ventielen. Deze werkzaamheden zijn allemaal onderdeel van hetzelfde pakket.</p></div></article>
@@ -37,7 +37,7 @@ export default function WerkwijzePage() {
       <section className="faq-section section">
         <div><p className="eyebrow"><span /> Veelgestelde vragen</p><h2>Goed om vooraf<br />te <em>weten.</em></h2></div>
         <div className="faq-list">
-          <details><summary>Wat kost een reiniging?</summary><p>Het complete reinigingspakket kost €199 inclusief btw. Neem contact op om een afspraak te maken.</p></details>
+          <details><summary>Wat kost een reiniging?</summary><p>De uitgebreide reiniging van ventilatiebox, kanalen en ventielen kost €199 inclusief btw. Voor het reinigen van een WTW-unit, inclusief nieuwe filters, spreken we de prijs vooraf met je af. Neem contact op om een afspraak te maken.</p></details>
           <details><summary>Hoe lang duurt een reiniging?</summary><p>Dat hangt af van de woning, het aantal ventielen en de bereikbaarheid van het systeem. Bij de afspraak geven we vooraf een passende indicatie.</p></details>
           <details><summary>Moet ik iets voorbereiden?</summary><p>Zorg dat de ventilatiebox en ventielen goed bereikbaar zijn. Als er meer nodig is, geven we dat vooraf aan.</p></details>
           <details><summary>Wordt het stoffig in huis?</summary><p>We werken gericht rond de ventilatiepunten en leveren de gebruikte werkplekken netjes op.</p></details>

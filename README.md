@@ -17,7 +17,7 @@ Bezoekers zien precies dezelfde pagina's, teksten, foto's, opmaak en bewegingen 
 | --- | --- |
 | Homepage | `app/page.tsx` |
 | Telefoon, e-mail, KvK | `app/lib/business.ts` |
-| Pakket en prijs | `app/lib/package.ts`, `app/diensten/page.tsx` |
+| Pakketten en prijzen | `app/lib/package.ts`, `app/diensten/page.tsx` |
 | Google-reviews | `app/lib/google-reviews.ts` |
 | Menu en footer | `app/components/site-header.tsx`, `app/components/site-footer.tsx` |
 | Opmaak | `app/styles/` |

@@ -11,7 +11,7 @@ import { whatsappHref } from "./whatsapp-link";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/diensten", label: "Ons pakket" },
+  { href: "/diensten", label: "Onze pakketten" },
   { href: "/werkwijze", label: "Werkwijze" },
   { href: "/over-ons", label: "Over ons" },
   { href: "/reviews", label: "Reviews" },
