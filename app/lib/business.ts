@@ -7,6 +7,8 @@ export const business = {
   email: "info@vvkanaalreiniging.nl",
   area: "Westland en omstreken",
   places: ["Naaldwijk", "'s-Gravenzande", "Monster", "Wateringen", "De Lier", "Honselersdijk", "Poeldijk", "Maasdijk", "Kwintsheul", "Ter Heijde"],
+  // Zelfde servicegebied als het Google Bedrijfsprofiel (naast Westland)
+  nearbyPlaces: ["Den Haag", "Delft", "Rijswijk", "Maassluis", "Vlaardingen", "Hoek van Holland"],
   address: "Nog in te vullen",
   chamberOfCommerce: "42012930",
   vatId: "Nog in te vullen",
