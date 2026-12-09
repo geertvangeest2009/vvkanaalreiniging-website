@@ -37,14 +37,14 @@ const businessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: business.name,
-  description: "Eén pakket: inspectie ventilatiebox, reinigen ventilatiebox, ventilatiekanalen en ventielen, en ventilatieadvies.",
+  description: "Inspectie en reiniging van ventilatiebox, ventilatiekanalen en ventielen, WTW-units reinigen en filters verwisselen, en ventilatieadvies.",
   url: business.siteUrl,
   logo: `${business.siteUrl}/vv-kanaalreiniging-logo.jpeg`,
   ...(business.phoneInternational ? { telephone: business.phoneInternational } : {}),
   ...(business.email ? { email: business.email } : {}),
-  areaServed: { "@type": "AdministrativeArea", name: business.area },
+  areaServed: [{ "@type": "AdministrativeArea", name: "Westland" }, ...[...business.places, ...business.nearbyPlaces].map(name => ({ "@type": "City", name }))],
   founder: [{ "@type": "Person", name: "Sil" }, { "@type": "Person", name: "Sam" }],
-  knowsAbout: ["Inspectie ventilatiebox", "Reinigen ventilatiebox", "Reinigen ventilatiekanalen", "Reinigen ventielen", "Ventilatieadvies"],
+  knowsAbout: ["Inspectie ventilatiebox", "Reinigen ventilatiebox", "Reinigen ventilatiekanalen", "Reinigen ventielen", "Ventilatieadvies", "Reinigen WTW-unit", "Filters WTW-unit verwisselen"],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -186,6 +186,7 @@ footer > div > a:hover { color: white; }
 footer .footer-business-data { grid-column: 1 / -1; display: flex; flex-direction: row; flex-wrap: wrap; gap: 14px 28px; border-top: 1px solid #ffffff21; padding-top: 24px; }
 .footer-business-data p { font-size: .75rem; color: var(--on-dark-soft); margin: 0; }
 .footer-business-data span { color: #d8e9f4; margin-right: 7px; }
+.footer-places { grid-column: 1 / -1; margin: -20px 0 0; font-size: .75rem; line-height: 1.6; color: var(--on-dark-soft); opacity: .8; }
 .footer-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: .75rem; color: var(--on-dark-soft); border-top: 1px solid #ffffff21; padding-top: 24px; margin: -14px 0 0; }
 
 /* The same identity, with layouts suited to each page. */
@@ -692,6 +693,7 @@ footer .footer-business-data { grid-column: 1 / -1; display: flex; flex-directio
 }
 
 /* One package, with direct contact instead of an intake form. */
+.cleaning-packages { display: flex; flex-direction: column; gap: 32px; }
 .cleaning-package { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 64px; padding: 48px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--cream); }
 .cleaning-package h2 { font-size: clamp(1.8rem,3vw,2.8rem); margin-bottom: 20px; }
 .cleaning-package-copy > p:not(.eyebrow) { color: var(--muted); margin-bottom: 28px; }
@@ -746,6 +748,7 @@ footer > div > p { color: var(--on-dark-soft); font-size: .875rem; line-height: 
 .package-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; margin: 0 0 24px; }
 .package-price strong { font-family: var(--font-manrope), sans-serif; font-size: clamp(2.5rem, 5vw, 3.5rem); line-height: 1.1; letter-spacing: -.04em; color: var(--ink); }
 .package-price span { color: var(--muted); font-size: .95rem; }
+.cleaning-package-copy > p.package-price-text { color: var(--ink); font-weight: 600; font-size: 1.1rem; margin: 0 0 24px; }
 
 .google-review-invite { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 72px; align-items: center; background: var(--cream); scroll-margin-top: 115px; }
 .google-review-invite h2 { font-size: clamp(2rem,3.6vw,3.3rem); }
