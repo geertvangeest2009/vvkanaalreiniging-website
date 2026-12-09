@@ -8,7 +8,7 @@ import { Arrow } from "../components/icons";
 export const metadata: Metadata = {
   alternates: { canonical: "/diensten" },
   title: "Onze pakketten",
-  description: "Twee pakketten in het Westland en omstreken: uitgebreide reiniging van ventilatiebox, kanalen en ventielen (€199), en WTW-unit reinigen inclusief filters verwisselen.",
+  description: "Twee pakketten in het Westland en omstreken: uitgebreide reiniging van ventilatiebox, kanalen en ventielen (€199), en WTW-unit en kanalen reinigen inclusief filters verwisselen.",
 };
 
 export default function DienstenPage() {
@@ -18,7 +18,7 @@ export default function DienstenPage() {
       <PageHero
         eyebrow="Onze pakketten"
         title={<>Alles voor een<br /><em>frisse luchtstroom.</em></>}
-        text="Kies de uitgebreide reiniging van je ventilatiebox, kanalen en ventielen, of laat je WTW-unit reinigen. Bij de WTW-reiniging verwisselen we ook de filters."
+        text="Kies de uitgebreide reiniging van je ventilatiebox, kanalen en ventielen, of laat je WTW-unit en kanalen reinigen. Bij de WTW-reiniging verwisselen we ook de filters."
         showAction={false}
       />
 

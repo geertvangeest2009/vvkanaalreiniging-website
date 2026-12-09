@@ -20,7 +20,7 @@ export default function Home() {
           <p className="eyebrow"><span /> Ventilatiekanalen reinigen in Westland en omstreken</p>
           <h1>Frisse lucht.<br /><em>Goed geregeld.</em></h1>
           <p className="hero-lead">
-            We reinigen je ventilatiebox, kanalen en ventielen, en ook je WTW-unit, inclusief nieuwe filters.
+            We reinigen je ventilatiebox, kanalen en ventielen, of je WTW-unit inclusief filters.
             Dat doen we in het Westland en omstreken, van eerste afspraak tot nette oplevering.
           </p>
           <ContactActions />
@@ -49,7 +49,7 @@ export default function Home() {
           <h2>Meer aandacht voor<br />wat je <em>niet ziet.</em></h2>
         </div>
         <div className="intro-copy">
-          <p>Twee pakketten voor je ventilatiesysteem: de uitgebreide reiniging van ventilatiebox, kanalen en ventielen voor €199, en het reinigen van je WTW-unit, waarbij we ook de filters verwisselen.</p>
+          <p>Twee pakketten voor je ventilatiesysteem: de uitgebreide reiniging van ventilatiebox, kanalen en ventielen voor €199, en het reinigen van je WTW-unit en kanalen, waarbij we ook de filters verwisselen.</p>
           <a className="text-link dark" href="/diensten">Bekijk onze pakketten <Arrow /></a>
         </div>
       </section>
