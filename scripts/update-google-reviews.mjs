@@ -2,7 +2,7 @@
 // reviews toe aan app/lib/google-reviews.json. Bestaande reviews blijven staan.
 //
 // Nodig: omgevingsvariabele GOOGLE_PLACES_API_KEY.
-// Optioneel: GOOGLE_PLACE_ID (anders zoekt het script het bedrijf op naam op).
+// Optioneel: GOOGLE_PLACE_ID (standaard staat het Place ID van het bedrijf hieronder).
 //
 // Let op: Google geeft per keer maximaal 5 reviews terug. Omdat dit script elke dag draait
 // en nieuwe reviews bewaart, komt elke nieuwe review er toch bij.
@@ -10,7 +10,9 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const FILE = new URL("../app/lib/google-reviews.json", import.meta.url);
 const KEY = process.env.GOOGLE_PLACES_API_KEY;
-const SEARCH_QUERY = "VVkanaalreiniging";
+// Place ID van "V.V kanaalreiniging" op Google (hoort bij de review-link g.page/r/Ce5zXPPmuqiaEBM).
+const DEFAULT_PLACE_ID = "ChIJJfqqMKRyG0oR7nNc8-a6qJo";
+const SEARCH_QUERY = "V.V kanaalreiniging";
 const MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
 
 if (!KEY) {
@@ -30,7 +32,8 @@ async function api(path, { method = "GET", fieldMask, body } = {}) {
 }
 
 async function findPlaceId() {
-  if (process.env.GOOGLE_PLACE_ID) return process.env.GOOGLE_PLACE_ID;
+  const fixed = process.env.GOOGLE_PLACE_ID || DEFAULT_PLACE_ID;
+  if (fixed) return fixed;
   const { places = [] } = await api("places:searchText", {
     method: "POST",
     fieldMask: "places.id,places.displayName,places.formattedAddress",
