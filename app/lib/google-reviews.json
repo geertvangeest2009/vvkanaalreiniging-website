@@ -2,19 +2,22 @@
   "_uitleg": "Dit bestand wordt elke dag automatisch bijgewerkt met nieuwe Google-reviews (scripts/update-google-reviews.mjs). Je mag het ook met de hand aanpassen: zet \"hidden\": true bij een review om hem niet op de site te tonen.",
   "reviews": [
     {
-      "id": "google-kees-vreugdenhil",
-      "name": "Kees Vreugdenhil",
+      "id": "google-miranda-hendriks",
+      "name": "Miranda Hendriks",
       "rating": 5,
-      "text": "Goede service , binnen anderhalf uur klaar, heerlijke schone lucht in huis , geen rotzooi achtergelaten dus zeer tevreden",
-      "dateLabel": "november 2026"
+      "text": "Topgasten! Vriendelijk en deskundig. Hebben ons geholpen met een ventilatiekap die al jaren aan vervanging toe was, maar wat onszelf niet lukte.",
+      "dateLabel": "november 2026",
+      "googleId": "places/ChIJJfqqMKRyG0oR7nNc8-a6qJo/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pWTWNFZEhabFZRWmpCMk1IVjZSR2RUY2xreWNGRRAB",
+      "publishedAt": "2026-11-26T17:40:25.481602762Z"
     },
     {
-      "id": "google-henk-van-de",
-      "name": "Henk Van De",
-      "rating": 4,
-      "text": "De lucht kanalen zijn grondig gereinigd inc de itobox, het systeem werkt weer als vanouds.\nJongens werken schoon en netjes! de prijsverhouding is goed.",
+      "id": "google-michel-bol",
+      "name": "Michel Bol",
+      "rating": 5,
+      "text": "2 jonge gasten die goed werk leveren. Ze weten wat ze doen en stralen goede energie uit. Resultaten lieten ze na afloop zien, was een flink verschil van voor en na dat zij waren geweest",
       "dateLabel": "november 2026",
-      "excerpt": true
+      "googleId": "places/ChIJJfqqMKRyG0oR7nNc8-a6qJo/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pGMVMxUlJibEF6TlZoRmFFOXVTemxqVW5wa2NsRRAB",
+      "publishedAt": "2026-11-11T12:41:49.089681645Z"
     },
     {
       "id": "google-mike-orizand",
@@ -22,21 +25,27 @@
       "name": "Mike Orizand",
       "rating": 5,
       "text": "Erg fijn dat Sil en collega alle mechanische ventilatiekanalen hebben schoongemaakt. Het was hard nodig. Ze werken snel en laten alles keurig schoon achter. Ik ben er erg blij mee. Bedankt! Dit zijn wat foto's van voor en na de behandeling.",
-      "dateLabel": "november 2026"
+      "dateLabel": "november 2026",
+      "googleId": "places/ChIJJfqqMKRyG0oR7nNc8-a6qJo/reviews/Ci9DQUlRQUNvZENodHljRjlvT200ekxVMDBUM051UkZacWFsSXlMV0ZOY25aaFkwRRAB",
+      "publishedAt": "2026-11-09T14:16:23.232858785Z"
     },
     {
-      "id": "google-michel-bol",
-      "name": "Michel Bol",
+      "id": "google-kees-vreugdenhil",
+      "name": "Kees Vreugdenhil",
       "rating": 5,
-      "text": "2 jonge gasten die goed werk leveren. Ze weten wat ze doen en stralen goede energie uit. Resultaten lieten ze na afloop zien, was een flink verschil van voor en na dat zij waren geweest",
-      "dateLabel": "november 2026"
+      "text": "Goede service , binnen anderhalf uur klaar, heerlijke schone lucht in huis , geen rotzooi achtergelaten dus zeer tevreden",
+      "dateLabel": "november 2026",
+      "googleId": "places/ChIJJfqqMKRyG0oR7nNc8-a6qJo/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xweVlXdHpjMUpNWlRoTE5GZG5lRXhPYTFsT05IYxAB",
+      "publishedAt": "2026-11-09T10:58:49.334419853Z"
     },
     {
-      "id": "google-miranda-hendriks",
-      "name": "Miranda Hendriks",
-      "rating": 5,
-      "text": "Topgasten! Vriendelijk en deskundig. Hebben ons geholpen met een ventilatiekap die al jaren aan vervanging toe was, maar wat onszelf niet lukte.",
-      "dateLabel": "november 2026"
+      "id": "google-henk-van-de",
+      "name": "Henk Van De",
+      "rating": 4,
+      "text": "De lucht kanalen zijn grondig gereinigd inc de itobox, het systeem werkt weer als vanouds.\nJongens werken schoon en netjes! de prijsverhouding is goed.",
+      "dateLabel": "november 2026",
+      "googleId": "places/ChIJJfqqMKRyG0oR7nNc8-a6qJo/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tSTk5YaHBSamsyTjNWSFUwdGZkblZyTlhaRFZrRRAB",
+      "publishedAt": "2026-11-06T16:23:41.944776341Z"
     },
     {
       "id": "google-annemarie-van-geest",
