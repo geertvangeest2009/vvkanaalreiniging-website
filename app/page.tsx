@@ -49,7 +49,7 @@ export default function Home() {
           <h2>Meer aandacht voor<br />wat je <em>niet ziet.</em></h2>
         </div>
         <div className="intro-copy">
-          <p>Twee pakketten voor je ventilatiesysteem: de uitgebreide reiniging van ventilatiebox, kanalen en ventielen voor €199, en het reinigen van je WTW-unit en kanalen, waarbij we ook de filters verwisselen.</p>
+          <p>Drie pakketten voor je ventilatiesysteem: de uitgebreide reiniging van ventilatiebox, kanalen en ventielen voor €199, het reinigen van je WTW-unit met nieuwe filters, en het vervangen van je ventilatiebox.</p>
           <a className="text-link dark" href="/diensten">Bekijk onze pakketten <Arrow /></a>
         </div>
       </section>

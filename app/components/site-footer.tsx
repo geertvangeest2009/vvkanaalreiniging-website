@@ -7,7 +7,7 @@ export default function SiteFooter() {
     <footer>
       <div className="footer-brand">
         <Link className="footer-name" href="/">VVkanaalreiniging</Link>
-        <p>VVkanaalreiniging reinigt ventilatieboxen, kanalen en ventielen en WTW-units, inclusief inspectie en ventilatieadvies.</p>
+        <p>VVkanaalreiniging reinigt ventilatieboxen, kanalen, ventielen en WTW-units, vervangt ventilatieboxen en geeft ventilatieadvies.</p>
       </div>
       <div><b>Pagina&apos;s</b><Link href="/">Home</Link><a href="/diensten">Onze pakketten</a><a href="/werkwijze">Werkwijze</a></div>
       <div><b>VVkanaalreiniging</b><a href="/over-ons">Over ons</a><a href="/reviews">Reviews</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/voorwaarden">Voorwaarden</a></div>
