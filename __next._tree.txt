@@ -1,3 +1,3 @@
-:HL["/_next/static/css/57471b6f531e3888.css","style"]
+:HL["/_next/static/css/96eba01e54c7d935.css","style"]
 :HL["/kanaal-na.webp","image",{"fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"pu6uGGVq5rkqiTM_IL9Pb"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"7uabi0IkgtvLYxd-WYvoD"}
