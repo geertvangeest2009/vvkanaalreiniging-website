@@ -17,8 +17,8 @@ export default function WerkwijzePage() {
         <div className="process-content">
           <div className="process-heading"><div><p className="eyebrow"><span /> Van bericht tot oplevering</p><h1 style={{ fontSize: "clamp(2.35rem, 4vw, 3.8rem)" }}>Heldere pakketten,<br /><em>van begin tot eind.</em></h1></div><p>We bieden drie pakketten aan: de uitgebreide reiniging van ventilatiebox, kanalen en ventielen, het reinigen van je WTW-unit inclusief het verwisselen van de filters, en het vervangen van je ventilatiebox.</p></div>
           <div className="process-steps large">
-            <article><span>1</span><div><h3>Contact & afspraak</h3><p>Neem contact op via WhatsApp, telefoon of e-mail. We bespreken het pakket en spreken de prijs en datum duidelijk af.</p></div></article>
-            <article><span>2</span><div><h3>Inspectie & reiniging</h3><p>We inspecteren de ventilatiebox en reinigen de box, ventilatiekanalen en ventielen. Deze werkzaamheden zijn allemaal onderdeel van hetzelfde pakket.</p></div></article>
+            <article><span>1</span><div><h3>Contact & afspraak</h3><p>Neem contact op via WhatsApp, telefoon of e-mail. We bespreken welk pakket bij je past en spreken de prijs en datum duidelijk af.</p></div></article>
+            <article><span>2</span><div><h3>Inspectie & uitvoering</h3><p>We inspecteren je systeem en doen het werk dat bij je pakket hoort: reinigen van ventilatiebox, kanalen en ventielen, je WTW-unit reinigen, of je ventilatiebox vervangen.</p></div></article>
             <article><span>3</span><div><h3>Advies & oplevering</h3><p>We maken altijd vóór-en-na-foto’s om het resultaat te laten zien. Je krijgt ventilatieadvies en we laten de werkplek netjes achter.</p></div></article>
           </div>
         </div>

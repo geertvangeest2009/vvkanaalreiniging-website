@@ -13,7 +13,7 @@ export const packages: readonly CleaningPackage[] = [
     id: "ventilatie",
     label: "Pakket 1 · Ventilatiesysteem",
     name: "Uitgebreide reiniging",
-    intro: "Alle onderstaande werkzaamheden horen bij dit pakket. Je hoeft geen losse diensten te kiezen.",
+    intro: "Alle werkzaamheden in het lijstje horen bij dit pakket. Je hoeft geen losse diensten te kiezen.",
     price: "€199",
     priceNote: "inclusief btw · voor het complete pakket",
     items: [
@@ -28,7 +28,7 @@ export const packages: readonly CleaningPackage[] = [
     id: "wtw",
     label: "Pakket 2 · Warmteterugwinning",
     name: "WTW reinigen",
-    intro: "Heb je een WTW-unit (warmteterugwinunit)? Dan reinigen we de unit, de kanalen en verwisselen we de filters. De prijs hangt af van de grootte van de kanalen.",
+    intro: "Heb je een WTW-unit (warmteterugwinunit)? Dan reinigen we de unit, de kanalen en de ventielen, en verwisselen we de filters. De prijs hangt af van de grootte van de kanalen.",
     priceNote: "Prijs op aanvraag",
     items: [
       "Inspectie WTW-unit",
