@@ -2,6 +2,14 @@
   "_uitleg": "Dit bestand wordt elke dag automatisch bijgewerkt met nieuwe Google-reviews (scripts/update-google-reviews.mjs). Je mag het ook met de hand aanpassen: zet \"hidden\": true bij een review om hem niet op de site te tonen.",
   "reviews": [
     {
+      "id": "google-j-2026-12-20",
+      "name": "J",
+      "rating": 5,
+      "text": "Top werk geleverd!! Na 1,5 was de klus geklaard, het zuurstof gehalte in huis ligt gelijk weer stuk hoger 👌\njonge gasten die netjes en snel werken voor mooie prijs.",
+      "dateLabel": "december 2026",
+      "publishedAt": "2026-12-20T15:00:00Z"
+    },
+    {
       "id": "google-miranda-hendriks",
       "name": "Miranda Hendriks",
       "rating": 5,
